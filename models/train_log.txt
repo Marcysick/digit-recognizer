@@ -1,0 +1,19 @@
+Устройство: mps
+train 55000, val 5000, test 10000
+Параметров в модели: 468,010
+epoch  1/12 | train loss 0.8004 acc 0.7392 | val loss 0.0854 acc 0.9730 | 10.8s
+epoch  2/12 | train loss 0.2797 acc 0.9106 | val loss 0.0780 acc 0.9758 | 8.2s
+epoch  3/12 | train loss 0.2297 acc 0.9266 | val loss 0.0572 acc 0.9814 | 8.2s
+epoch  4/12 | train loss 0.1829 acc 0.9432 | val loss 0.0392 acc 0.9872 | 8.2s
+epoch  5/12 | train loss 0.1526 acc 0.9535 | val loss 0.0370 acc 0.9880 | 8.1s
+epoch  6/12 | train loss 0.1290 acc 0.9601 | val loss 0.0302 acc 0.9908 | 8.3s
+epoch  7/12 | train loss 0.1138 acc 0.9645 | val loss 0.0282 acc 0.9912 | 8.2s
+epoch  8/12 | train loss 0.1009 acc 0.9685 | val loss 0.0247 acc 0.9920 | 8.4s
+epoch  9/12 | train loss 0.0889 acc 0.9728 | val loss 0.0202 acc 0.9942 | 8.3s
+epoch 10/12 | train loss 0.0777 acc 0.9755 | val loss 0.0202 acc 0.9932 | 8.2s
+epoch 11/12 | train loss 0.0689 acc 0.9787 | val loss 0.0185 acc 0.9940 | 8.1s
+epoch 12/12 | train loss 0.0675 acc 0.9787 | val loss 0.0184 acc 0.9946 | 8.1s
+
+TEST: loss 0.0119, accuracy 0.9956 (44 ошибок из 10000)
+Модель сохранена: models/cnn.pt
+История обучения: models/cnn_history.json

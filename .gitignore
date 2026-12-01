@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Окружение
+.venv/
+venv/
+
+# Данные (MNIST скачивается автоматически при первом запуске)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Тесты и кэши
+.pytest_cache/
+
+# macOS / редакторы
+.DS_Store
+.vscode/
+.idea/
+
+# Gradio
+.gradio/
+flagged/
+.claude/

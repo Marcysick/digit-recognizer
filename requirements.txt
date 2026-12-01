@@ -1,0 +1,16 @@
+# Основные зависимости (проверено на Python 3.13, macOS / Apple M3)
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+torch>=2.2
+torchvision>=0.17
+opencv-python>=4.9
+gradio>=4.0
+
+# Для ноутбуков и тестов
+ipykernel>=6
+nbconvert>=7
+pytest>=8
+
+# Сам проект как пакет (src/digit_recognizer), в режиме редактирования
+-e .

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "digit-recognizer"
+version = "1.0.0"
+description = "Распознавание рукописных цифр и чисел: от нейросети на NumPy до CNN на PyTorch и обработки фото с OpenCV"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "scikit-learn>=1.4",
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "opencv-python>=4.9",
+    "gradio>=4.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ipykernel>=6", "nbconvert>=7"]
+
+[project.scripts]
+digit-train = "digit_recognizer.train:main"
+digit-predict = "digit_recognizer.predict:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
